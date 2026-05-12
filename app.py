@@ -1,1 +1,1 @@
-print("GIT learning")
+print("GIT basic learning")
